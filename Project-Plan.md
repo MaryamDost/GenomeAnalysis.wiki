@@ -48,3 +48,11 @@ _Figure 1 Workflow for analysis 1 (Genome Assembly) and analysis 2 (Differential
 ## Project organization 
 Data and code are separated. Folders or file names starts with a number, since by default they will be shown in alphanumerical order. It is easier to know in which order they were created when they are numerically organized. Data files, especially big data files, os compressed. I will be working both on my local computer and on UPPMAX depending on which program I will be running. 
 
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/9823e827d39a26f60785066e5a77e7478dd41b28/image/DataStructureOfRep.jpg)
+_Figure 2 Data structure of the repository._
+
+**Timeplan**
+The timeframe of the project is 24/3-20/5 and the checkpoints of the different methods are noted in the table below. 
+**Table 3: Analyses checkpoints**
+
+
