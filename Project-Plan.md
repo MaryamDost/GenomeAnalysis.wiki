@@ -39,3 +39,5 @@ To different analyses will be performed. The first is to use PacBio and obtain t
 * Reads preprocessing: trimming + quality check (before and after)
 * Mapping and counting RNA-seq reads, and analyzing differential expression. 
 
+
+![](image/image001.jpg)
