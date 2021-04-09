@@ -43,3 +43,8 @@ To different analyses will be performed. The first is to use PacBio and obtain t
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/56c2e94fddd3278f119239043cfda3414d8a2159/image/image001.jpg)
 
 _Figure 1 Workflow for analysis 1 (Genome Assembly) and analysis 2 (Differential Gene Expression)_
+
+
+## Project organization 
+Data and code are separated. Folders or file names starts with a number, since by default they will be shown in alphanumerical order. It is easier to know in which order they were created when they are numerically organized. Data files, especially big data files, os compressed. I will be working both on my local computer and on UPPMAX depending on which program I will be running. 
+
