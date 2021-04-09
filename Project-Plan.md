@@ -48,11 +48,26 @@ _Figure 1 Workflow for analysis 1 (Genome Assembly) and analysis 2 (Differential
 ## Project organization 
 Data and code are separated. Folders or file names starts with a number, since by default they will be shown in alphanumerical order. It is easier to know in which order they were created when they are numerically organized. Data files, especially big data files, os compressed. I will be working both on my local computer and on UPPMAX depending on which program I will be running. 
 
-![](https://github.com/MaryamDost/GenomeAnalysis/blob/9823e827d39a26f60785066e5a77e7478dd41b28/image/DataStructureOfRep.jpg)
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/9caddbc1f67d9060d80df249eb7f1d6312262c3d/image/DataStructureOfRep.jpg)
+
 _Figure 2 Data structure of the repository._
 
-**Timeplan**
+## Timeplan
 The timeframe of the project is 24/3-20/5 and the checkpoints of the different methods are noted in the table below. 
 **Table 3: Analyses checkpoints**
+|Weak            | Deadline     | 
+| :------------- |:-------------|
+|13	|Seminar|
+|14	|Project planning|
+|16	|Genome Assembly + Genome annotation|
+|16	|Comparative genomics|
+|17-18	|RNA mapping|
+|19	|Synteny|
+
+## References
+Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology, doi 10.1128/AEM.02091-17. 
+
+
+
 
 
