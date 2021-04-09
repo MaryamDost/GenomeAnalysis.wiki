@@ -8,13 +8,34 @@ This project is about to re-produce some of the analyses in Christel et al., re-
 ## Methods
 To different analyses will be performed. The first is to use PacBio and obtain the whole ge-nome sequence. This will be done through de novo assembly of the genome from long reads. The fully assembled genome will then be annotated to investigate its synteny with a closely-related species. The second is transcriptomics and differential gene expression analysis using paired reads obtained by RNA-seq.
 
+**Table 1: Analysis 1, Genome Assembly (Data from WGS):**
 
+| Analysis               | Software        | Running time        |
+| :--------------------- |:----------------| :-------------------|
+|Genome assembly	 |Canu	           |~ 11,5 h (2 cores)   |
+|Assembly evaluation	 |Quast	           |< 15 min (1 core)    |
+|Assembly evaluation 	 |MUMmerplot	   |< 5 min (1 core)     |
+|Annotation	         |Prokka	   |< 5 min (2 cores)    |
+|Annotation	         |eggNOGmapper	   |~ 1 h (HMM algorithm)|
+|Synteny comparison	 |blastn	   |                     |
 
-| Analysis              | Software        | Running time  |
+**Table 2: Analysis 2, Transcriptomics and Differential Gene Expression (Data from RNA-Seq):**
+
+| Analysis               | Software        | Running time  |
 | :--------------------- |:----------------| :-------------|
-| Quality control 	|FastQC	          |               |
-|Trimming	        |Trimmomatic	  |~ 15min per file, 5 files (2 Cores)|
+| Quality control 	 |FastQC	   |               |
+|Trimming	         |Trimmomatic	   |~ 15min per file, 5 files (2 Cores)|
 |Quality control 	|FastQC	          |
 |Aligner	        |BWA	          |~ 5 h (2 cores)|
 |RNA-seq reads counting	|Htseq	          |~ 8 h          |
 |Differential Expression|Deseq2 (Rlibrary)|	          |
+
+## Workflow
+**Following data analyses will be performed:**
+* Genome assemble of PacBio reads.
+* Assembly quality assessment
+* Structural and functional annotation. 
+* Synteny comparison with a closely related genome 
+* Reads preprocessing: trimming + quality check (before and after)
+* Mapping and counting RNA-seq reads, and analyzing differential expression. 
+
