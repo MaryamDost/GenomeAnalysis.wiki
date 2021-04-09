@@ -40,4 +40,6 @@ To different analyses will be performed. The first is to use PacBio and obtain t
 * Mapping and counting RNA-seq reads, and analyzing differential expression. 
 
 
-![](image/image001.jpg)
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/56c2e94fddd3278f119239043cfda3414d8a2159/image/image001.jpg)
+
+_Figure 1 Workflow for analysis 1 (Genome Assembly) and analysis 2 (Differential Gene Expression)_
