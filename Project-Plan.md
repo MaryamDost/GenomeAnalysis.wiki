@@ -55,14 +55,14 @@ _Figure 2 Data structure of the repository._
 ## Timeplan
 The timeframe of the project is 24/3-20/5 and the checkpoints of the different methods are noted in the table below. 
 **Table 3: Analyses checkpoints**
-|Weak            | Deadline     | 
+|Day             | Deadline     | 
 | :------------- |:-------------|
-|13	|Seminar|
-|14	|Project planning|
-|16	|Genome Assembly + Genome annotation|
-|16	|Comparative genomics|
-|17-18	|RNA mapping|
-|19	|Synteny|
+|26/3	|Seminar|
+|6/4	|Project planning|
+|15/4	|Genome Assembly + Genome annotation|
+|28/4	|Comparative genomics|
+|4/5	|RNA mapping|
+
 
 ## References
 Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2018. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilumT. Applied and Environmental Microbiology, doi 10.1128/AEM.02091-17. 
