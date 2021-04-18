@@ -1,0 +1,7 @@
+[Home](https://github.com/MaryamDost/GenomeAnalysis/wiki)
+
+[Project plan](https://github.com/MaryamDost/GenomeAnalysis/wiki/Project-Plan)
+
+# 1. Genome Assembly
+> [Genome Assembly - Canu ](https://github.com/MaryamDost/GenomeAnalysis/wiki/Genome-Assembly#genome-assembly---canu)
+
