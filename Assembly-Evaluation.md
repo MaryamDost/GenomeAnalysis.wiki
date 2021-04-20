@@ -42,7 +42,7 @@ The mummerplot shows that genome is assembled from the complimentary DNA stand a
 
 Based on the discussion above and under lab questions, we can conclude that the quality of the obtained genome assembly is good enough for further analysis.
 
-# Lab manual question
+# Lab manual questions
 
 - What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 
