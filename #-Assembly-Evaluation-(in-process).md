@@ -39,9 +39,9 @@ N50, N90: N is the length for den shortest contig among contigs that covers a ce
 
 - How does your assembly compare with the reference assembly? What can have caused the differences?
 
+The assembly compares very well to the reference genome from the article. It is al-most of the same length, the length of the contig containing the genome is same and both contains the same % GC-content. The small differences between these values could be due to the use of different methods. 
+The mummer plot shows that we have the same number of exact matches between the sequences. The different is that I have sequenced the complimentary DNA stand. 
+
 - Why do you think your assembly is better/worse than the public one?
 
-- When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.
-- Is this expected?
-- Does that mean your assembly is bad? Why?
-
+The assembled sequence length and contig is longer then the referent which is better but other than that I don’t indicate some remarkable differences be-tween assemblies. Prokaryotic genomes are easy to assemble due to their small and circular size. The same result could be easily produced in spite of using different tools and technique. 
