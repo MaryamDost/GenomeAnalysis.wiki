@@ -40,7 +40,7 @@ According to [NCBI genome list](https://www.ncbi.nlm.nih.gov/genome/browse#!/pro
 
 The mummerplot shows that genome is assembled from the complimentary DNA stand and because the genome is circular, we have ended in different positions. It is possible to get a more similar result, by sequencing the same DNA strand as the reference genome and manipulate the program to start at the same position. However, this is not necessary as the desired result has already been obtained.
 
-Based on the discussion above and under lab questions, we can conclude that the quality of the obtained genome assembly is good enough for further analysis.
+Based on the discussion above and under [lab manual questions](https://github.com/MaryamDost/GenomeAnalysis/wiki/Assembly-Evaluation#lab-manual-questions), we can conclude that the quality of the obtained genome assembly is good enough for further analysis.
 
 # Lab manual questions
 
