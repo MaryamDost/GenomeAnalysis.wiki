@@ -38,7 +38,7 @@ More statistics is found in the report,[genomeAssemblyQC_Qustreport.pdf](https:/
 
 According to [NCBI genome list](https://www.ncbi.nlm.nih.gov/genome/browse#!/prokaryotes/Leptospirillum) the GC content for Leptospirillum is around 50 % which matched with our GC value.  The result shows the we have a high genome fraction value and duplication ratio that is close to 1 which declares that the contigs cover almost all reference genome and does not overlap. More discussion about the similarities in Lab questions. 
 
-The mummerplot shows that genome is assembled from the complimentary DNA stand and because the genome is circular, we have ended in different positions. It is possible to get a more similar result, by sequencing the same DNA strand as the reference genome and manipulate the program to start at the same position. However, this is not necessary as the desired result has already been obtained.
+A dotplot of all the MUMs between two sequences can reveal their macroscopic similarity. The mummerplot shows that genome is assembled from the complimentary DNA stand and because the genome is circular, we have ended in different positions. It is possible to get a more similar result, by sequencing the same DNA strand as the reference genome and manipulate the program to start at the same position. However, this is not necessary as the desired result has already been obtained.
 
 Based on the discussion above and under [lab manual questions](https://github.com/MaryamDost/GenomeAnalysis/wiki/Assembly-Evaluation#lab-manual-questions), we can conclude that the quality of the obtained genome assembly is good enough for further analysis.
 
