@@ -56,3 +56,8 @@ The mummer plot shows that we have the same number of exact matches between the 
 - Why do you think your assembly is better/worse than the public one?
 
 The assembled sequence length and contig is longer then the referent which is better but other than that I don’t indicate some remarkable differences be-tween assemblies. Prokaryotic genomes are easy to assemble due to their small and circular size. The same result could be easily produced in spite of using different tools and technique. 
+
+## References
+
+Alexey Gurevich, Vladislav Saveliev, Nikolay Vyahhi, Glenn Tesler, QUAST: quality assessment tool for genome assemblies Bioinformatics, Volume 29, Issue 8, 15 April 2013, https://academic.oup.com/bioinformatics/article/29/8/1072/228832 
+
