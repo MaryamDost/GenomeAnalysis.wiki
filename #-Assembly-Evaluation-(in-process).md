@@ -34,8 +34,13 @@ More statistics is found in the report,[genomeAssemblyQC_Qustreport.pdf](https:/
 # Lab manual question
 
 - What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
+
+N50, N90: N is the length for den shortest contig among contigs that covers a certain percentage of the bases of the assembly. The number 50 and 90, respectively, account for this percentage. The help to evaluate the continuity of the assembly. To assess the quality of the assembly thou depend on many different factors. We see that out contig that contains the genome cover more than 50 percent of the genome which is a further indication of that is the contig contains the bacterial genome. However, we must also analyze the similarity of the total size and number of ORFs and other properties such as GC content with the reference genome, or genomes from similar species in case we lack reference genome. Other thing we can look at is if the assembly and the data are consistent, e.g., deep coverage, consistent paired reads and few mismatches. 
+
 - How does your assembly compare with the reference assembly? What can have caused the differences?
+
 - Why do you think your assembly is better/worse than the public one?
+
 - When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.
 - Is this expected?
 - Does that mean your assembly is bad? Why?
