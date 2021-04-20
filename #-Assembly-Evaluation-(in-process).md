@@ -1,5 +1,35 @@
 # Assembly Evaluation 
+The assembly quality had to be assessed to determine whether the assembly results meet the quality requirements or not. The assembled genome was compared with the reference genome by aligning the sequences and evaluating the result. The following tools were used:
 
+**Quality Assessment Tool for Genome Assemblies**, **QUAST**, is a quality assessment tool that through various parameters evaluates and compares genome assemblies. The detailed script on how to run QUAST is found in [Code directory](https://github.com/MaryamDost/GenomeAnalysis/blob/main/Code/0102_assemblyQC_quast.sh).
+
+**MUMmer** was used to find the maximum exact matches between the sequences. **Mummerplot** was used to visualize the result produced by MUMmer. It is a tool that generated a dot plor representation of the comparison.  The detailed script on how to run MUMmer and produce mummerplot is found in [Code directory](https://github.com/MaryamDost/GenomeAnalysis/blob/main/Code/0103_assemblyQC_MUMmer.sh).
+
+## Result 
+Table 2. Some quality statistics from the report obtained with Quast. 
+|Statistic| WGS_assembly.contigs |
+|:--------|:-------|
+|Largest alignment|	146367|
+|# contigs | 3|
+|Largest contig|2575927|
+|Total length| 2625141|
+|Reference length| 2610531|
+|GC (%)| 54.06|
+|Reference GC (%)| 54.14|
+|N50| 2575927|
+|NG50| 2575927|
+|Largest alignment| 2452183|
+|Total aligned length |2575885|
+|# misassemblies| 2|
+|NA75 |2452183|
+|NGA75 |2452183|
+|LA75| 1|
+|LGA75| 1|
+|# fully unaligned contigs|2|
+
+More statistics is found in the report,[genomeAssemblyQC_Qustreport.pdf](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/genomeAssemblyQC_Qustreport.pdf), obtained with Quast
+
+![Figure ?](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/lferriphilum_MUMmerPlot.png)
 
 # Lab manual question
 
