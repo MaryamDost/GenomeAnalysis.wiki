@@ -4,4 +4,5 @@
 
 # 1. Genome Assembly
 > [Genome Assembly - Canu ](https://github.com/MaryamDost/GenomeAnalysis/wiki/Genome-Assembly#genome-assembly---canu)
+>[Assembly Evaluation](https://github.com/MaryamDost/GenomeAnalysis/wiki/Assembly-Evaluation)
 
