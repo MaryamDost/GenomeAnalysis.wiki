@@ -2,12 +2,12 @@
 
 [Project plan](https://github.com/MaryamDost/GenomeAnalysis/wiki/Project-Plan)
 
-# 1. Genome Assembly
+**1. Genome Assembly**
 > [Genome Assembly - Canu ](https://github.com/MaryamDost/GenomeAnalysis/wiki/Genome-Assembly#genome-assembly---canu)
 
 >[Assembly Evaluation](https://github.com/MaryamDost/GenomeAnalysis/wiki/Assembly-Evaluation)
 
-# 2.Differential Expression Analysis
+**2.Differential Expression Analysis**
 
 
 
