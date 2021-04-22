@@ -17,6 +17,7 @@ The quality of the provided trimmed reads were then checked by FastQC running th
 As mentioned, the result from FastQC in both cases above was then summarized by running MultiQC. This tool was installed on local computer with the help av git commands provided [here](https://multiqc.info/docs/#running-multiqc). The program then runs simply by this command: "multiqc .". 
 
 # Result
+## Data from raw reads 
 Tabel1: General statistics in raw reads
 |Sample|   %Duplicates|%G |Sample|   %Duplicates|%G |
 |:-----------|:-------|:-----|:-----------|:-------|:-----|
@@ -32,13 +33,24 @@ Tabel1: General statistics in raw reads
 |ERR2036633_2|	96.1|	56.0|ERR2117292_2|	96.1|	56.0|
 	 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCrawdata/fastqc_per_base_sequence_quality_plot.png)
-Figure 1:Sequence quality per base for each run in with raw reads	  
+Figure 1:Sequence quality per base for each run in raw reads	  
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCrawdata/fastqc_adapter_content_plot.png)
 Figure 2: Adapter content for all runs in row reads
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCrawdata/fastqc_per_sequence_gc_content_plot.png)
 Figure 3: The distribution of GC content in raw reads
+
+## Data from trimmed reads
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCtrimdata/fastqc_per_base_sequence_quality_plot.png)
+Figure 4:Sequence quality per base for each run with trimmed reads
+
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCtrimdata/fastqc_adapter_content_plot.png)
+Figure 5: Adapter content for all runs in trimmed reads
+
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCtrimdata/fastqc_per_sequence_gc_content_plot.png)
+Figure 6: The distribution of GC content in raw reads
+
 
 
 
