@@ -16,3 +16,30 @@ The quality of the provided trimmed reads were then checked by FastQC running th
 
 As mentioned, the result from FastQC in both cases above was then summarized by running MultiQC. This tool was installed on local computer with the help av git commands provided [here](https://multiqc.info/docs/#running-multiqc). The program then runs simply by this command: "multiqc .". 
 
+# Result
+
+|Sample|   %Duplicates|%G 
+|ERR2036629_1	96.3	56.0	
+|ERR2036629_2	95.8	56.0	 
+|ERR2036630_1	96.8	56.0	 
+|ERR2036630_2	96.1	56.0	 
+|ERR2036631_1	82.5	52.0	 
+|ERR2036631_2	81.7	52.0	 
+|ERR2036632_1	87.9	52.0	 
+|ERR2036632_2	87.3	51.0	 
+|ERR2036633_1	96.7	56.0	 
+|ERR2036633_2	96.1	56.0	 
+ERR2117288_1	96.3	56.0	 
+ERR2117288_2	95.8	56.0	 
+ERR2117289_1	96.8	56.0	 
+ERR2117289_2	96.1	56.0	 
+ERR2117290_1	82.5	52.0 
+ERR2117290_2	81.7	52.0 
+ERR2117291_1	87.9	52.0 
+ERR2117291_2	87.3	51.0 
+ERR2117292_1	96.7	56.0 
+ERR2117292_2	96.1	56.0	
+
+
+
+
