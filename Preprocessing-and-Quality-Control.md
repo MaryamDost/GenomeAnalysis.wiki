@@ -33,7 +33,7 @@ Tabel1: General statistics in raw reads
 |ERR2036633_2|	96.1|	56.0|ERR2117292_2|	96.1|	56.0|
 	 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCrawdata/fastqc_per_base_sequence_quality_plot.png)
-Figure 1:Sequence quality per base for each run in raw reads	  
+Figure 1: The mean quality value across each base position in the raw reads	  
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCrawdata/fastqc_adapter_content_plot.png)
 Figure 2: Adapter content for all runs in row reads
@@ -41,18 +41,21 @@ Figure 2: Adapter content for all runs in row reads
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCrawdata/fastqc_per_sequence_gc_content_plot.png)
 Figure 3: The distribution of GC content in raw reads
 
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCrawdata/fastqc_per_sequence_quality_scores_plot.png)
+Figur 4: The number of reads with average quality scores in raw reads
+
 ## Data from trimmed reads
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCtrimdata/fastqc_per_base_sequence_quality_plot.png)
-Figure 4:Sequence quality per base for each run with trimmed reads
+Figure 5:The mean quality value across each base position in the trimmed reads
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCtrimdata/fastqc_adapter_content_plot.png)
-Figure 5: Adapter content for all runs in trimmed reads
+Figure 6: Adapter content for all runs in trimmed reads
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCtrimdata/fastqc_per_sequence_gc_content_plot.png)
-Figure 6: The distribution of GC content in raw reads
+Figure 7: The distribution of GC content in raw reads
 
-
-
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCtrimdata/fastqc_per_sequence_quality_scores_plot.png)
+Figur 8: The number of reads with average quality scores in trimmed reads
 
 	
 
