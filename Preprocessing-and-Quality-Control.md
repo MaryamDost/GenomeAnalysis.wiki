@@ -57,6 +57,60 @@ Figure 7: The distribution of GC content in raw reads
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/MultiQCtrimdata/fastqc_per_sequence_quality_scores_plot.png)
 Figur 8: The number of reads with average quality scores in trimmed reads
 
+
+# Discussion
+
+
+## Lab manual questions
+
+* _**What is the structure of a FASTQ file?**_
+
+A FASTQ file is a text file that contains the sequence data and uses four lines per sequence. The first line begins with a '@' character followed by a sequence identifier with the information about the sequencing run and the cluster. Line two is the sequence (the base calls; A, C, T, G and N) and line three begins with a '+' separator and is optionally followed by the same se-quence identifier (and any description like sequence length) again. The fourth line contains the base call quality scores. These are Phred +33 encoded, using ASCII characters to represent the numerical quality scores.
+
+* _**How is the quality of the data stored in the FASTQ files? How are paired reads identified?**_
+
+As mention in previous answer the quality of data is stored as Phred quality score in fourth line of a sequence entry in the file.  The Phred score is difined by the equation Q = -10 log10 P, a property which is logarithmically related to the base-calling error probabilities. The higher the score is the higher is the probability that the base is assigned correctly. 
+
+The FASTQ format encodes phred scores as ASCII characters. For the paired reads, the re-verse reads are found in a second file that has the same order as the first file, with the same headers.
+
+* _**How is the quality of your data?**_
+
+Figure 1 shows clearly that our data needed to be trimmed to get rid of adapters, as it shows bad mean quality score at the ends of the sequences. We can see in figure 2 that our raw data contains a high number of adapters and in figure 4 we see that the Phres score is quite law for many of the sequences. As conclusion we can say that I quality of the raw read are not good and needs to be processed.  
+
+
+* _**What can generate the issues you observe in your data? Can these causes any problems during subsequent analyses?**_
+
+The issues in figure 1 is that the quality score is low at both ends which mean that sequence is still attached to adapters so we need to get rid av them. We see that the trimmning has worked and after trimming the number of adapters has decreased a lot. The phred score got also higher after the Data was trimmed. 
+
+The per base sequence content plot does not look good, which is probably due to the fact that we are dealing with RNA sequencing data so this we can ignore. 
+
+One issue that is concerning the is the Gc content, with has lots large bumps and far from be-ing a smooth curve. This could fairly indicate substantial contamination, but could also be caused by biased selection during sample preparation (e.g. low quality sample, low yield, PCR amplification bias).
+
+The plot for sequence duplication levels is also not good. Some factors that could affect the duplication levels, which may also be relevant in our case, are over-sequencing, a lot of PCR, the presence of the adapters and the bump on the right side can also be caused by contami-nation. High duplication levels are to be expected in RNA-seq libraries since to capture lowly expressed transcripts it can be necessary to oversequence. This is common in smaller RNA-seq libraries which is what we are dealing with here. 
+
+Overall, the quality of the raw reads is not bad as some the problems were corrected by trimming the reads and the problems which were caused due to the type of library, we are using is hard to correct. We have now seen another piece of evidence indicating that we are working on a contaminated sample and therefore must take this in consideration while doing further analysis and evaluating the results.
+
+* _**How many reads have been discarded after trimming?**_
+
+ERR2036629 for raw reads has a total sequence 24278349 and for the trimmed one (paired forward) we got 21793091 which is a difference of 2485258 e.g., a 10.24% of the reads were discarded. 
+
+* _**How can this affect your future analyses and results?**_
+
+This will improve our results. The law quality reads might have error that will affect the align-ment. 
+
+* _**How is the quality of your data after trimming?**_
+
+After trimming the quality of the data got much better, which is a reasonable result because adapters negatively impact sequencing data quality, and may even cause a run to stop prema-turely (hence the red lines). Figure 5 and 8 show how the score are improved after trimming and show that there is no subset of reads with particularly low quality. The per base sequence content has also improved significantly since we have trimmed the beginning of the reads. 
+
+* _**What do the LEADING, TRAILING and SLIDINGWINDOW options do?**_
+
+LEADING removes low quality bases from the beginning. As long as a base has a value below the chosen threshold the base will be removed and the next base will be investigated.
+
+TRAILING does the same as LEADING but from the other end (the tail) of the read.
+
+SLIDINGWINDOW trimmer will cut the leftmost position in the window where the average quality drops below the threshold and remove the rest of the read. However if there is low quality in the very beginning of the read then it will fail the minimum length tests and be removed completely.
+
+
 	
 
 
