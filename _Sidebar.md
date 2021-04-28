@@ -8,7 +8,7 @@
 >[Assembly Evaluation](https://github.com/MaryamDost/GenomeAnalysis/wiki/Assembly-Evaluation)
 
 **2.Differential Expression Analysis**
-[Preprocessing and Quality Control](https://github.com/MaryamDost/GenomeAnalysis/wiki/Preprocessing-and-Quality-Control)
+>[Preprocessing and Quality Control](https://github.com/MaryamDost/GenomeAnalysis/wiki/Preprocessing-and-Quality-Control)
 
 
 
