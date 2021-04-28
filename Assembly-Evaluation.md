@@ -3,7 +3,7 @@ The assembly quality had to be assessed to determine whether the assembly result
 
 **Quality Assessment Tool for Genome Assemblies**, **QUAST**, is a quality assessment tool that through various parameters evaluates and compares genome assemblies. The detailed script on how to run QUAST is found in [Code directory](https://github.com/MaryamDost/GenomeAnalysis/blob/main/Code/0102_assemblyQC_quast.sh).
 
-**MUMmer** was used to find the maximum exact matches between the sequences. **Mummerplot** was used to visualize the result produced by MUMmer. It is a tool that generated a dot plor representation of the comparison.  The detailed script on how to run MUMmer and produce mummerplot is found in [Code directory](https://github.com/MaryamDost/GenomeAnalysis/blob/main/Code/0103_assemblyQC_MUMmer.sh).
+**MUMmer** was used to find the maximum exact matches between the sequences. **Mummerplot** was used to visualize the result produced by MUMmer. It is a tool that generated a dot plor representation of the comparison.  The detailed script on how to run MUMmer and produce mummerplot is found in [Code directory](https://github.com/MaryamDost/GenomeAnalysis/blob/main/Code/0102_assemblyQC_MUMmer.sh).
 
 ## Result 
 Table 2. Some quality statistics from the report obtained with Quast. 
