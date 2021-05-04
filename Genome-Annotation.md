@@ -3,6 +3,9 @@ To identify genes that are responsible for _L. ferriphilum’s_ characteristic m
 **Prokka** is a software tool that annotated genes and identifies coding regions, RNA (i.e., tRNA, rRNA) sequences and features of the annotated sequences in prokaryotic genomes. The code that was used to run for prokka is found in Code directory. More information about prokka and its out puts is found on its manual.
 
 **eggNOG-mapper** is a tool that is used for fast functional annotation. Another functional annotation was also conducted by this tool. It was conducted in its online server using the structural annotation from Prokka (.faa file) as input.
+
+## Result
+
 |    | Article    | Project  |
 |:---|:---|:---|
 |Total no. of genes| 2541 |2594 |
