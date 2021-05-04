@@ -18,7 +18,7 @@ To identify genes that are responsible for _L. ferriphilum’s_ characteristic m
 
 ## Lab manual question
 
-What types of features are detected by the software? Which ones are more reliable a priori? 
+- What types of features are detected by the software? Which ones are more reliable a priori? 
 
 Prokka detects coding regions (CDS), RNAs (rRNA, tRNA, tmRNA) and CRISPR arrays. I think the most reliable are the coding regains due to the lack of introns and rRNA and tRNA sequences because they are widely conserved among bacterial species.
 
