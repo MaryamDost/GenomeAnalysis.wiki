@@ -3,21 +3,45 @@ To identify genes that are responsible for L. ferriphilum’s characteristic met
 **Prokka** is a software tool that annotated genes and identifies coding regions, RNA (i.e., tRNA, rRNA) sequences and features of the annotated sequences in prokaryotic genomes. The code that was used to run for prokka is found in Code directory. More information about prokka and its out puts is found on its manual.
 
 **eggNOG-mapper** is a tool that is used for fast functional annotation. Another functional annotation was also conducted by this tool. It was conducted in its online server using the structural annotation from Prokka (.faa file) as input.
+|    |     |   |
+|:---|:---|:---|
+|bases| 2575927|
+|CDS| 2594|
+|CRISPR| 1|
+|misc_RNA| 6|
+|rRNA| 6|
+|tRNA| 48 |
+|tmRNA| 1|
 
 ## Lab manual question
-- What is the structure of a SAM file, and how does it relate to a BAM file?
 
-SAM stands for the [Sequence Alignment/Map](http://samtools.github.io/hts-specs/SAMv1.pdf), is a file format to store alignment infor-mation of short reads mapped against reference sequences. It usually starts with a header section followed by alignment information as tab separated lines for each read. The header always starts with @ followed by header record type. The alignment line has 11 mandatory fields the provides essential information about the alignment. 
+What types of features are detected by the software? Which ones are more reliable a priori? 
 
-BAM file which stores the same data in a compressed, indexed, binary form and is only readable by computers. 
+Prokka detects coding regions (CDS), RNAs (rRNA, tRNA, tmRNA) and CRISPR arrays. I think the most reliable are the coding regains due to the lack of introns and rRNA and tRNA sequences because they are widely conserved among bacterial species.
 
-- What is the structure of vcf and bcf files?
+- How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
-VCF stand for [Variant Call Format](VCFv4.2.pdf (samtools.github.io)) is a text file that was designed for SNPs and short INDELs but works for structural variations. It’s usually stored in a compressed manner. A single ‘fileformat’ field that says with version of VCF is used, is always required as first line in the file. The header line names the 8 fixed, mandatory columns which are #CHROM, POS, ID, REF, ALT, QUAL, FILTER and INFO, and then data lines each containing information about a position in the genome.
+The number of features detected by prokka and the result from the article can be seen in table 1. The difference is in the detected coding regions (article 2486 vs my Pokka result 2594) which might due to the difference in the used database, as a custom database specific to the Leptospirillum genus was constructed in the article.
 
-BCF which stands for binary variant call format, is the binary version of VCF. It keeps the same information in VCF, while much more efficient to process especially for many samples. The relationship between BCF and VCF is similar to that between BAM and SAM.
+- Why is it more difficult to do the functional annotation in eukaryotic genomes?
+
+Eukaryotic genome sequences contain repetitive sequences that complicate the annotation process. Repeat identification and masking simply change the bases in repetitive regions to an “N” or “X” nucleotide, allowing downstream tools to ignore the repeat. It is also difficult because a small percentage of the genome is coding and the genes contain introns and exons. These features make it very hard to annotate without evidence.
 
 
+- How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem? 
+
+Running this command `grep -o -i hypothetical Lferriphilum.gff | wc -l` in terminal gave me the number of hypothetical proteins to 1330. 
+
+Prokka predicts a coding sequence there using [prodigal](https://github.com/hyattpd/prodigal/wiki/introduction) but fails to perform a functional annota-tion due to not finding a homologous gene with a know function in the searched database. This happens with the gene in not present in the database or produced protein has not been yet characterized for its function. 
+One way they tackled it in the article was to create a custom database. However, they also annotated many hypothetical proteins. _L.ferriphilum_ is not very well studied so it is more likely we will find many proteins that plays an important role in understanding biochemical and physiological pathways such as finding new and unknown structures and functions. I will try to find an efficient approach and technique to predict the function of these genes. An example of such technique is protein-protein interaction analyses.
+
+- How can you evaluate the quality of the obtained functional annotation? 
+
+When you do not know what result to get, it becomes difficult to evaluate the quality of it. One way to control the quality is to control it experimentally but it may not be an option as it is expensive and time consuming. One way to strengthen the result though is by checking for oth-er information, for example if there are promoter sites. 
+
+- How comparable are the results obtained from two different structural annotation softwares?
+
+In this project the structural annotation was conducted by prokka only. However, I guess it will be similar in our case because we are dealing with bacterial genomes. the software will only find likely open reading frames and do not have to predict possible splice variants (no introns in bacterial genomes)
 
 
 
