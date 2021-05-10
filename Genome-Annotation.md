@@ -11,7 +11,7 @@ To identify genes that are responsible for _L. ferriphilum’s_ characteristic m
 |Total no. of genes| 2541 |2594 |
 |No. of protein-encoding genes|2486|??|
 |No. of RNA genes (rRNA/tRNA/tmRNA) |6/48/1|6/48/1|
-|No. of CDSs with functional prediction| 1,846 |1264
+|No. of CDSs with functional prediction| 1,846 |???
 |CDS| 2486| 2594|
 |CRISPR| 1|1 |
 
