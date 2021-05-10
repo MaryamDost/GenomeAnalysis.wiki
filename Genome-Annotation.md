@@ -1,6 +1,6 @@
 To identify genes that are responsible for _L. ferriphilum’s_ characteristic metabolism one must identify the coding regions in the genome and fine out their functions. This is done in a process called structural and functional annotation which was performed here by using Prokka and eggNOG.
 
-**Prokka** is a software tool that annotated genes and identifies coding regions, RNA (i.e., tRNA, rRNA) sequences and features of the annotated sequences in prokaryotic genomes. The code that was used to run for prokka is found in Code directory. More information about prokka and its out puts is found on its manual.
+**Prokka** is a software tool that annotated genes and identifies coding regions, RNA (i.e., tRNA, rRNA) sequences and features of the annotated sequences in prokaryotic genomes. The code that was used to run for prokka is found in [Code directory](https://github.com/MaryamDost/GenomeAnalysis/blob/main/Code/0103_AnnotationProkka.sh). More information about prokka and its out puts is found on its [manual](https://github.com/tseemann/prokka/blob/master/README.md#output-files).
 
 **eggNOG-mapper** is a tool that is used for fast functional annotation. Another functional annotation was also conducted by this tool. It was conducted in its online server using the structural annotation from Prokka (.faa file) as input.
 
@@ -8,13 +8,14 @@ To identify genes that are responsible for _L. ferriphilum’s_ characteristic m
 
 |    | Article    | Project  |
 |:---|:---|:---|
-|Total no. of genes| 2541 |2594 |
+|Total no. of genes| 2541 |2594 (2757)|
 |No. of protein-encoding genes|2486|??|
 |No. of RNA genes (rRNA/tRNA/tmRNA) |6/48/1|6/48/1|
 |No. of CDSs with functional prediction| 1,846 |???
 |CDS| 2486| 2594|
 |CRISPR| 1|1 |
 
+## Discussion 
 
 ## Lab manual question
 
