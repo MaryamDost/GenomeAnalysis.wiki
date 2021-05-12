@@ -15,7 +15,7 @@ The Canu-assembly produced three different contigs:
 ##  Discussion 
 tig00000001 has almost the same size a the reference genome (2,569,357 bp) and is very likely to contain the genom. tig00000002 has slightly more base bp than the phage reference genome (41,141 pb) but is most probably it. tig00000008 is very short in size and has also a very low GC content(indicating instability) and is probably a result of sequencing errors/contamination.
 
-## Lab manual question
+## Labmanual question
 - What information can you get from the plots and reports given by the assembler (if
 you get any)?
 
