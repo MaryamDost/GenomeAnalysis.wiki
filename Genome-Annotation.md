@@ -6,16 +6,19 @@ To identify genes that are responsible for _L. ferriphilum’s_ characteristic m
 
 ## Result
 
-|    | Article    | Project  |
-|:---|:---|:---|
-|Total no. of genes| 2541 |2594 (2757)|
-|No. of protein-encoding genes|2486|??|
-|No. of RNA genes (rRNA/tRNA/tmRNA) |6/48/1|6/48/1|
-|No. of CDSs with functional prediction| 1,846 |???
-|CDS| 2486| 2594|
-|CRISPR| 1|1 |
+|    | Article    | prokka | eggNOG|
+|:---|:---|:---|:-----|
+|Total no. of genes| 2541 |2656| 2594|
+|No. of RNA genes (rRNA/tRNA/mRNA) |6/48/1|6/48/1||
+|No. of CDS with functional prediction| 1846 |1356|1960|
+|CDS| 2486| 2594|2019|
+|CRISPR| 1|1 ||
 
 ## Discussion 
+The result shows that values obtained with eggNOG for 'Total number of genes' and the 'number of CDS' are closer with the value obtained in article. EggNOG uses orthology predictions for functional annotation which is considered to be more precise than traditional homology searches. It avoids transferring annotations from paralogs which are duplicate genes with a higher chance of being involved in functional divergence. 
+The difference in CDS could be due to the same reason.
+
+Overall, the values are quite reasonable. 
 
 ## Lab manual question
 
