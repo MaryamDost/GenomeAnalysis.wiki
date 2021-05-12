@@ -8,6 +8,18 @@ figure 1: Illustration of the mapping process.
 
 **Burrows-Wheeler Alignment tool (BWA)** was used to map the reads to the reference genome. It executes short reads alignment and performs gapped alignment for single-end reads, supports paired-end mapping, generates mapping quality and gives multiple hits if required. BWA has SAM (Sequence Alignment/Map format) as default output alignment format. Here the SAM file was then piped into SAMtools and converted to a BAM file which stores the same data in a compressed, indexed, binary form. A detailed code on how to use and run BWA for the mapping and how to convert and sort the data is found inside the [Code directory](https://github.com/MaryamDost/GenomeAnalysis/blob/main/Code/0204_mappingBWA.sh).
 
+
+## Results 
+|Sample	|Treatment|Mapped Reads (%)|
+|:-------|:--------|:-----------|
+|ERR2036629|	Continuous|	99.53|
+|ERR2036630|	Continuous|	99.56|
+|ERR2036631|	Bioleaching|	69.62|
+|ERR2036632|	Bioleaching|	71.96|
+|ERR2036633|	Continuous|	99.73|
+
+
+
 ## Lab manual question
 - What is the structure of a SAM file, and how does it relate to a BAM file?
 
