@@ -23,7 +23,7 @@ Table 1:
 |ERR2036630|	Continuous|	99.56|44106931|48.37|45.42|0.21|
 |ERR2036631|	Bioleaching|	69.62|31807300|27.51|2.10|14.50|
 |ERR2036632|	Bioleaching|	71.96|32680129|27.44|2.34|13.34|
-|ERR2036633|	Continuous|	99.73||52.04
+|ERR2036633|	Continuous|	99.73||52.04|44.99|0.12
 
 
 
@@ -79,6 +79,14 @@ Do you see big differences between replicates?
 
 Not really, the values are about the same between replicates. However, the technical replicates have identical values which means that they are the same sequences.
 
+- What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
+
+As already mentioned, for continuous cultures only 1 % and for bioleaching cultures about 13-15% had no alignment. However, if the read count is very low it might be due to the ex-pression so low that it does not translate to function. If there is no read count does not mean that the gene is not expressed, but could be due to failed sequencing due to low expression or that the gene is not expressed at that time. However, it is more likely that the gene is not expressed if none of the replicates has any read counts for that gene.
+
+
+The counts per gene range from 0 to over 500000 in samples. Generally, is hard to say how many counts would indicate that the gene is express (for reasons above) as it pretty clear that genes can at times show a very marginal expression. The number of counts only makes sense in a comparison with something else (ie a second condition).
+
+In our case with multiple replicates, we can calculate the average of the normalized expression counts between the two conditions and run a statistical test such as t.test to compare if there is a difference of expression between our genes of interest and the control gene. If the result is significant, we can calculate the ratio between the means of expressions and compare with the results of RT-PCR.
 
 ## Reference 
 
