@@ -12,5 +12,6 @@
 **2.Differential Expression Analysis**
 >[Preprocessing and Quality Control](https://github.com/MaryamDost/GenomeAnalysis/wiki/Preprocessing-and-Quality-Control)
 
+>[Read Mapping & Counting](https://github.com/MaryamDost/GenomeAnalysis/wiki/Read-Mapping-&-Counting)
 
 
