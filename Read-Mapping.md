@@ -35,7 +35,7 @@ Table 2:
 |![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/ERR2036629_coverage.png)|![ERR2036631](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/ERR2036631.png)|
 
 
-
+![anything until i find som good name](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/Coverage_blue31_red29.png)
 ## Lab manual question
 - What is the structure of a SAM file, and how does it relate to a BAM file?
 
