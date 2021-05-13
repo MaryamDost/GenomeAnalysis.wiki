@@ -1,10 +1,10 @@
 # Map reads on a reference genome
-Mapping is a process that align reads to the reference genome to obtain one or more alignment between each read and the reference genome. The process is illustrated in figure 1.
+Mapping is a process that align reads to the reference genome to obtain one or more alignment between each read and the reference genome. The process is illustrated in image 1.
 
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/mapping.png)
 
-figure 1: Illustration of the mapping process. 
+**Image 1:** Illustration of the mapping process. 
 
 **Burrows-Wheeler Alignment tool (BWA)** was used to map the reads to the reference genome. It executes short reads alignment and performs gapped alignment for single-end reads, supports paired-end mapping, generates mapping quality and gives multiple hits if required. BWA has SAM (Sequence Alignment/Map format) as default output alignment format. Here the SAM file was then piped into SAMtools and converted to a BAM file which stores the same data in a compressed, indexed, binary form. A detailed code on how to use and run BWA for the mapping and how to convert and sort the data is found inside the [Code directory](https://github.com/MaryamDost/GenomeAnalysis/blob/main/Code/0204_mappingBWA.sh).
 
@@ -13,10 +13,12 @@ HTSeq is a tool associated with python framework to analys high-throughput seque
 
 The package also includes a htseq-count tool for pre-processing RNA-sequencing reads before differential expression analysis. It counts for each gene how many aligned reads overlap its exons. As the script is designed specifically for differential expression analysis, only reads mapping unambiguously to a single gene are counted, whereas reads aligned to multiple positions or overlapping with more than one gene are discarded. 
 
-## Results 
-Table 1:
+After containing BAM and gff file Htseq was used to count reads. A detailed code to run Htseq i found in [Code directory](https://github.com/MaryamDost/GenomeAnalysis/blob/main/Code/0205_counting_Htseq.sh), more on Htseq and its output is found on its [documentation](https://htseq.readthedocs.io/en/release_0.11.1/count.html)
 
-|Sample	   |Treatment   | Mapped Reads (%)|Total no. genes aligned| No feature(%)| Ambiguous (%)|Low alignment quality genes |Genes not aligned(%)|
+## Results 
+**Table 1:** The percentage of reads that mapped back to the genome and the output values from read counting.  
+
+|Sample	   |Treatment   | Mapped Reads (%)|Total no. genes aligned| No feature(%)| Ambiguous (%)|Low alignment quality genes(%) |Genes not aligned(%)|
 |:---------|:----------|:--------------- |:----------------------|:--------------|:-----------|:---------------------------|:-------------------|
 |ERR2036629|Continuous |99.53            |43709513               |2.44           |0.47        |44.46                       |0.21                |
 |ERR2036630|Continuous |99.56            |44106931               |2.44           |0.29        |45.42                       |0.21                |
@@ -26,14 +28,20 @@ Table 1:
 
 
 
-Table 2: 
-
-|ERR2036629|ERR2036631|
-|:---------|-----------|
 |![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/ERR2036629_coverage.png)|![ERR2036631](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/ERR2036631.png)|
+|:---------|-----------|
+|**Image 2:** Visualisation of ERR2036629 RNAseq reads in Artemis (bamview) |**Image 3:** Visualisation of ERR2036629 RNAseq reads in Artemis (bamview)|
 
 
-![anything until i find som good name](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/Coverage_blue31_red29.png)
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/Coverage_blue31_red29.png)
+**Image 4:** Visualisation of the read covarage of ERR2036629 (red) and ERR2036631 (blue) in Artemis (bamview) 
+
+
+## Discussion 
+I really wanted to to visualize mapped reads in the genome to get a better understanding it. It was quite difficult to visualize BAM files on Uppmax, at least I could not find any good tool, but since I already had Artemis installed in my local machine, I used it. These files are very large in size so I chose to work with a representative from each culture. The BAM files were loaded together with the assembled genome in Artemis BamView and the resulting images is presented as Results.
+
+Images 2-4 shows that there is a clear difference in expression within and between the genome. There are regions with high gene expression and there are regions with less. The bioleaching has generally more coverage then the continuous culture which is consistent with the fact that there is more coverage for features that are highly expressed than for features which have low expression. This could indicate that the expression of these gene is affected by the conditions of these cultures. 
+
 ## Lab manual question
 - What is the structure of a SAM file, and how does it relate to a BAM file?
 
