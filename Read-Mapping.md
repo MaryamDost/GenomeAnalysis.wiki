@@ -16,6 +16,7 @@ Htseq runs one or more files containing the aligned reads in SAM or BAM format a
 The package also includes a htseq-count tool for pre-processing RNA-sequencing reads before differential expression analysis. It counts for each gene how many aligned reads overlap its exons. As the script is designed specifically for differential expression analysis, only reads mapping unambiguously to a single gene are counted, whereas reads aligned to multiple positions or overlapping with more than one gene are discarded. 
 
 ## Results 
+Table 1:
 |Sample	|Treatment |Mapped Reads (%)|Total no. genes aligned| High alignment quality genes(%)|Low alignment quality genes |Genes not aligned(%)|
 |:------|:---------|:---------------|:----------------------|:-------------------------------|:---------------------------|:-------------------|
 |ERR2036629|	Continuous|	99.53|43709513|47.59|44.46|0.21|
@@ -23,6 +24,11 @@ The package also includes a htseq-count tool for pre-processing RNA-sequencing r
 |ERR2036631|	Bioleaching|	69.62|31807300|27.51|2.10|14.50|
 |ERR2036632|	Bioleaching|	71.96|32680129|27.44|2.34|13.34|
 |ERR2036633|	Continuous|	99.73||52.04
+
+
+
+Table 2: 
+
 |ERR2036629|ERR2036631|
 |:---------|-----------|
 |![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/ERR2036629_coverage.png)|![ERR2036631](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/ERR2036631.png)|
@@ -41,6 +47,38 @@ BAM file which stores the same data in a compressed, indexed, binary form and is
 VCF stand for [Variant Call Format](VCFv4.2.pdf (samtools.github.io)) is a text file that was designed for SNPs and short INDELs but works for structural variations. It’s usually stored in a compressed manner. A single ‘fileformat’ field that says with version of VCF is used, is always required as first line in the file. The header line names the 8 fixed, mandatory columns which are #CHROM, POS, ID, REF, ALT, QUAL, FILTER and INFO, and then data lines each containing information about a position in the genome.
 
 BCF which stands for binary variant call format, is the binary version of VCF. It keeps the same information in VCF, while much more efficient to process especially for many samples. The relationship between BCF and VCF is similar to that between BAM and SAM.
+
+- What percentage of your reads map back to your contigs? Why do you think that is?
+
+As seen in table 1 almost a 100 % of the reads from continuous cultures mapped back to the contig, while for bioleaching cultures only about 70% of the reads mapped back. This is further indication of contamination in bioleaching cultures. The 30 % that did not map back might belong to some other species that obviously has different RNA sequence.  However, it is interesting that both replication for the bioleaching cultures missing about the same percentage. I would guess that the contamination happened before culturing or by some thing else that was in contact with both cultures.   
+
+- What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic?
+
+The main issue is the existence of intron which can be too large for mRNA to reach the other exon junctions.  Reads map to the multiple places it the genome or transcriptome is called multi-reads and usually comes from pseudogenes, ortholog genes that lost function though Duplication. In eukaryotic genome 20-80% is occupied by transposable elements (TEs) and most RNA softwares are not capable to handle these highly repetitive regions of the genome.
+ 
+This definitely differs in prokaryotes, mainly due to the lack of introns and also because prokaryotic genome is much lesser in size than eukaryotes and has much higher gene density.
+
+- What percentage of reads map to genes?
+
+For continuous cultures around 2-3% of reads mapped to genes in the genome, for bioleach-ing cultures however around 45% mapped to genes. 
+
+- How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
+
+As seen in the table for continuous cultures only 1 % and for bioleaching cultures about 13-15% did not map at all to genes due to the reasons already explained. However, we also see that the majority of the continuous cultures (45 %, for bioleaching about 2%) did not map due to low quality reads. The reason is probably due to rRNA existing in multiple copies in the genome which leads to low quality scores. 
+
+“Batch culture samples were depleted of rRNA with the bacterial Ribo-Zero rRNA removal kit (Illumina) prior to library preparation” according to the article. For continuous culture this step might not have worked well so the reads also include other RNAs like tRNA or mRNA.
+
+
+- What do you interpret from your read coverage differences across the genome? Do you see big differences between replicates?
+
+We are dealing with expression data the coverage is not the same across the genome. The parts that is more expressed have a higher coverage than those that are less expressed. 
+
+Yes, the bioleaching cultures has generally a higher coverage across genome than the continuous one. 
+
+Do you see big differences between replicates?
+
+Not really, the values are about the same between replicates. However, the technical replicates have identical values which means that they are the same sequences.
+
 
 ## Reference 
 
