@@ -18,12 +18,12 @@ The package also includes a htseq-count tool for pre-processing RNA-sequencing r
 ## Results 
 Table 1:
 |Sample	   |Treatment   |Mapped Reads (%)|Total no. genes aligned| No feature(%)|Ambigues (%)|Low alignment quality genes |Genes not aligned(%)|
-|:---------|:----------|:---------------|:----------------------|:-------------------------------|:---------------------------|:-------------------|
+|:---------|:----------|:--------------- |:----------------------|:--------------------------|:---------------------------|:-------------------|
 |ERR2036629|Continuous |	99.53   |43709513|47.59|44.46|0.21|
 |ERR2036630|Continuous |	99.56   |44106931|48.37|45.42|0.21|
 |ERR2036631|Bioleaching|	69.62   |31807300|27.51|2.10|14.50|
 |ERR2036632|Bioleaching|	71.96   |32680129|27.44|2.34|13.34|
-|ERR2036633|Continuous |	99.73   |44816648|        |52.04|44.99|0.12
+|ERR2036633|Continuous |	99.73   |44816648|52.04|44.99|0.12
 
 
 
