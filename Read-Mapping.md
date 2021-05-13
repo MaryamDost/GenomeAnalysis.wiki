@@ -42,7 +42,9 @@ I really wanted to to visualize mapped reads in the genome to get a better under
 
 Images 2-4 shows that there is a clear difference in expression within and between the genome. There are regions with high gene expression and there are regions with less. The bioleaching has generally more coverage then the continuous culture which is consistent with the fact that there is more coverage for features that are highly expressed than for features which have low expression. This could indicate that the expression of these gene is affected by the conditions of these cultures. 
 
-## Lab manual question
+I while calculating and documenting the results i noticed that the values for the technical replicates are identical, therefore, I strongly suspected the these sequences are the same thus I am going further with only those that starts with ERR203. More is discussed under Lab-manual question.
+
+## Lab-manual question
 - What is the structure of a SAM file, and how does it relate to a BAM file?
 
 SAM stands for the [Sequence Alignment/Map](http://samtools.github.io/hts-specs/SAMv1.pdf), is a file format to store alignment infor-mation of short reads mapped against reference sequences. It usually starts with a header section followed by alignment information as tab separated lines for each read. The header always starts with @ followed by header record type. The alignment line has 11 mandatory fields the provides essential information about the alignment. 
