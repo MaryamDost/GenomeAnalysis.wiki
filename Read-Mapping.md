@@ -18,12 +18,12 @@ The package also includes a htseq-count tool for pre-processing RNA-sequencing r
 ## Results 
 Table 1:
 
-|Sample	   |Treatment   |Mapped Reads (%)|Total no. genes aligned| No feature(%)|Ambigues (%)|Low alignment quality genes |Genes not aligned(%)|
-|:---------|:----------|:--------------- |:----------------------|:--------------------------|:---------------------------|:-------------------|
-|ERR2036629|Continuous |	99.53   |43709513                |2.44          |0.47        |44.46                       |0.21|
-|ERR2036630|Continuous |	99.56   |44106931                |48.37          |45.42       |0.21                       ||
-|ERR2036631|Bioleaching|	69.62   |31807300                |27.51          |2.10         |14.50||
-|ERR2036632|Bioleaching|	71.96   |32680129                |27.44           |2.34           |13.34              ||
+|Sample	   |Treatment   | Mapped Reads (%)|Total no. genes aligned| No feature(%)| Ambiguous (%)|Low alignment quality genes |Genes not aligned(%)|
+|:---------|:----------|:--------------- |:----------------------|:--------------|:-----------|:---------------------------|:-------------------|
+|ERR2036629|Continuous |99.53            |43709513               |2.44           |0.47        |44.46                       |0.21                |
+|ERR2036630|Continuous |99.56            |44106931               |2.44           |0.29        |45.42                       |0.21                |
+|ERR2036631|Bioleaching|69.62            |31807300               |6.93           |4.49        |2.10                        |14.53               |
+|ERR2036632|Bioleaching|	71.96   |32680129                |7.68           |4.08        |2.34                        |13.34               |
 |ERR2036633|Continuous |	99.73   |44816648                |2.48          |0.38         |44.99                       |0.12                |
 
 
