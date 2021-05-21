@@ -1,13 +1,25 @@
 # Differential expression analysis
 
 Differential expression analysis is a process that takes the normalized read count data and performs statistical analysis to discover quantitative changes in expression levels between experimental groups. In this project we conduct the differences in the expression of different genes between cultures in different conditions: chemostat and bioleaching. 
-For this analysis R packages and DESeq2 library were used. I ran R in UPPMAX, the steps which conducted the analysis and created the differential expression plots is scripted and found here. 
-
+For this analysis R packages and DESeq2 library were used. I ran R in UPPMAX, the steps which conducted the analysis and created the differential expression plots is scripted and found here. Heat map were created [online](http://www.heatmapper.ca/expression/) and `grep` was used to find genes in file and compare the result that are presenten in table 2 and 3. 
 ## Results 
 
-![Figure 1](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/DEseq_plot.png)
-![Figure 2](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/pca.png)
-![Figure 3](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/heatmap.png)
+![Figure 1](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/pca.png)![]
+
+**Figure 1**: PCA Plot; the bottom axes read PCA scores of the samples (dots) and left axes is the loading plot; how strongly each characteristic influences the principal components. 
+
+
+![Figure 2](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/heatmap.png)
+
+**Figure 2**: Heatmap; force each gene to have zero mean and standard deviation=1, shows the comparisons between genes. Pink low score, white middle score and green shows high scores
+
+![Figure 3](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/DEseq_plot.png)
+
+
+**Figure 3**: MA plot; scatter plot of log2 fold changes (M, on the y-axis) versus the average expression signal (A, on the x-axis). Points away from M=0 and with high A-values ares significant, the ones above M=0 are upregulated and the ones below are downregulated. 
+
+**Table 1**: the comparison of project results with the results presented in the papper and its bilaga
+
 
 |     |Protein (Prokka)      |  Gene(prokka&eggNOG)    |function (eggNOG)     |Paper result|
 |:----|:-----|:-----|:----|:----|
@@ -26,6 +38,28 @@ For this analysis R packages and DESeq2 library were used. I ran R in UPPMAX, th
 |LFT_00771|	hypothetical protein|	fliL|	Controls the rotational direction of flagella during chemotaxis|fliL; flagellar biosynthesis protein; flagellar FliL protein (A)|
 |LFT_00785|	Signal transduction histidine-protein kinase AtoS|Prokka: atoS  eggNOG: flrB	|phosphorelay sensor kinase activity|atoS; sensory histidine kinase in two-component regulatory system with AtoC; two-component system, NtrC family, sensor histidine kinase AtoS (A) & sensory box sensor histidine kinase; two-component system, sensor histidine kinase FlrB (A)
 |LFT_01065|	hypothetical protein|	yeiH|	Membrane protein|
+
+**Table 2**: some other intresstion genes discussed in the papper
+|Gene/gene group mention in paper|Genes annotated|	The functional annotation of the annotated genes|
+|:---|:---|:---|
+|Cytochrome (reposible for energy conservation)	|I annotated 6 genes (3 of them were presented as hypothetical protein by prokka);They annotated 3 genes|	ccoN: oxidoreductase activity, acting on a heme group of donors, oxygen as acceptor; ccpA: Cytochrome c551 peroxidase|
+|RubisCO (Carbon dioxide fixation) Ribulose bisphosphate carboxylase large|	mtnW|product=2%2C3-diketo-5-methylthiopentyl-1-phosphate enolase|
+|Nif_specific|	Alla expect nifU||	
+|nasA|	Major Facilitator Superfamily	|Nitrate transporter|
+
+
+## Discussion 
+
+PCA plot (figure 2) looks good as the chemostat cultures are clustered on the left and the bioleaching are clustered on the right side. The differences between cultures are clearly much higher than the differences between the replicates. However, we have only 5 samples (3 samples in chemostat and 2 samples in bioleaching) to compare the gene expression between them. I feel like it is not enough data to be able to draw definite conclusions with but enough to mark some differences in gene expression between cultures. Some differences in gene expressions are also visible in heatmap (figure 2). 
+In the produced heatmap Z-scores of the gene expression measurements are used instead of log2-transformed. Z-scores are centered and normalized, so it is easier to interpret the color as standard deviations from the mean, which make is easier to have an intuitive idea of the relative variation of that value. If we want to show differences between samples, it is good to make Z-score by genes. 
+
+The MA plot (figure 3) visualizes gene expression datasets identifying gene expression changes from the two different conditions in terms of log fold change (M) on Y-axis and log of the mean of normalized expression counts of chemostat and bioleaching samples (A) on X-axis. Genes the are clustered around M=0 are genes with similar expression, we are not going to see significant differences between these expression between the two conditions. The points away from M=0 and with high A values are the those which interests us.
+
+MA plot does not show which genes are statistically significant, we will need Volcano plot for that. I did not know this when producing the result so I produced manually chose significant genes with high adjusted p values and compered it with the results from the paper. 
+As seen in table 1 almost all genes were match with there result. I identified a gene bepA_2 (beta-barrel) which interestingly was not identified by them. When I search for ectC gene amoungst their annotation I recognize that they have annotated a gene with structural annotation, L-ectoine syn-thase but no gene name; eggNOG identified the function as following: Catalyzes the circularization of gamma-N-acetyl- alpha,gamma-diaminobutyric acid (ADABA) to ectoine (1,4,5,6- tetrahydro-2-methyl-4-pyrimdine carboxylic acid), which is an excellent osmoprotectant. 
+
+Other interesting genes that were mentioned in paper we also identified(was not able to identify nifU), some of them in presented in table 2. 
+
 
 ## Lab-manual Questions
 
