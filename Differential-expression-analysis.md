@@ -8,6 +8,24 @@ For this analysis R packages and DESeq2 library were used. I ran R in UPPMAX, th
 ![Figure 1](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/DEseq_plot.png)
 ![Figure 2](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/pca.png)
 
+|     |Protein (Prokka)      |  Gene(prokka&eggNOG)    |function (eggNOG)     |Paper result|
+|:----|:-----|:-----|:----|:----|
+|LFT_00035|Cation efflux sytem protein CusA|Prokka: cusA_1 eggNOG: czcA|silver ion transport| heavy metal efflux pump, CzcA family|
+|LFT_00250	||	cheZ|	Chemotaxis phosphatase|cheZ; chemotaxis regulator, protein phosphatase for CheY; K03414 chemotaxis protein CheZ (A)|
+|LFT_00398|Glutamine-fructose-6-phosphate aminotransferase [isomerizing]|glmS_1|Catalyzes the first step in hexosamine metabolism, converting fructose-6P into glucosamine-6P using glutamine as a nitrogen source|glutamine-fructose-6-phosphate transaminase (isomerizing)|
+|LFT_00419|hypothetical protein||Type I phosphodiesterase nucleotide pyrophosphatase|Type I phosphodiesterase/nucleotide pyrophosphatase |
+|LFT_00432|hypothetical protein|epsH|	Putative glycosyltransferase EpsH|Glycosyltransferase involved in cell wall bisynthesis ; Glycan biosynthesis and metabolism;Lipopolysaccharide biosynthesis|
+|LFT_00433|hypothetical protein|ntpI|	ATP hydrolysis coupled proton transport||
+|LFT_00447|Beta-barrel	       |bepA_2|	|
+|LFT_00544|Adenylylsulfate reductase subunit beta|aprB|   |aprB: adenylylsulfate reductase, beta subunit|
+|LFT_00628|L-ectoine synthase|	ectC |Catalyzes the circularization of gamma-N-acetyl- alpha,gamma-diaminobutyric acid (ADABA) to ectoine (1,4,5,6- tetrahydro-2-methyl-4-pyrimdine carboxylic acid), which is an excellent osmoprotectant|putative ectoine synthase; L-ectoine synthase |
+|LFT_00761|RNA polymerase sigma factor FliA| fliA|              |fliA; RNA polymerase, sigma 28 (sigma F) factor; RNA polymerase sigma factor for flagellar operon FliA (A)|
+|LFT_00765|Flagellar biosynthetic protein FlhB| flhB| Required for formation of the rod structure in the basal body of the flagellar apparatus. Together with FliI and FliH, may constitute the export apparatus of flagellin|flhB; flagellin export apparatus, substrate specificity protein; flagellar biosynthetic protein FlhB (A)|
+|LFT_00769|	hypothetical protein|	fliZ|	fliZ flagellar reglatory|flagellar protein FliO/FliZ|
+|LFT_00771|	hypothetical protein|	fliL|	Controls the rotational direction of flagella during chemotaxis|fliL; flagellar biosynthesis protein; flagellar FliL protein (A)|
+|LFT_00785|	Signal transduction histidine-protein kinase AtoS|Prokka: atoS  eggNOG: flrB	|phosphorelay sensor kinase activity|atoS; sensory histidine kinase in two-component regulatory system with AtoC; two-component system, NtrC family, sensor histidine kinase AtoS (A) & sensory box sensor histidine kinase; two-component system, sensor histidine kinase FlrB (A)
+|LFT_01065|	hypothetical protein|	yeiH|	Membrane protein|
+
 ## Lab-manual Questions
 
 - If your expression results differ from those in the published article, why could it be?
