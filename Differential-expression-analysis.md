@@ -7,6 +7,7 @@ For this analysis R packages and DESeq2 library were used. I ran R in UPPMAX, th
 
 ![Figure 1](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/DEseq_plot.png)
 ![Figure 2](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/pca.png)
+![Figure 3](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/heatmap.png)
 
 |     |Protein (Prokka)      |  Gene(prokka&eggNOG)    |function (eggNOG)     |Paper result|
 |:----|:-----|:-----|:----|:----|
