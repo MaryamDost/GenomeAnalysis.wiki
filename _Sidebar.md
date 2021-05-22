@@ -14,4 +14,6 @@
 
 >[Read Mapping & Counting](https://github.com/MaryamDost/GenomeAnalysis/wiki/Read-Mapping-&-Counting)
 
+>[Differential expression analysis](https://github.com/MaryamDost/GenomeAnalysis/wiki/Differential-expression-analysis)
+
 
