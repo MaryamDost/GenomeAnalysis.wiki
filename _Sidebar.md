@@ -9,11 +9,15 @@
 
 >[Genome Annotation](https://github.com/MaryamDost/GenomeAnalysis/wiki/Genome-Annotation)
 
+>[Synteny comparison](https://github.com/MaryamDost/GenomeAnalysis/wiki/Synteny-comparison)
+
 **2.Differential Expression Analysis**
 >[Preprocessing and Quality Control](https://github.com/MaryamDost/GenomeAnalysis/wiki/Preprocessing-and-Quality-Control)
 
 >[Read Mapping & Counting](https://github.com/MaryamDost/GenomeAnalysis/wiki/Read-Mapping-&-Counting)
 
 >[Differential expression analysis](https://github.com/MaryamDost/GenomeAnalysis/wiki/Differential-expression-analysis)
+
+**Conclusion**
 
 
