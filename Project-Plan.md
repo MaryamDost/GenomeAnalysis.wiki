@@ -1,12 +1,13 @@
 # Project Plan 
 ## Background 
-Leptospirillum ferriphilum is a Gram negative, chemolithoautotrophic, and acidophilic bac-teria i.e. bacteria that is found in acidic, metal-rich environments. They are obligate aerobe and gain energy only by oxidizing iron, generating ferric iron (Fe3+) using ferrous iron (Fe2+) as an electron donor.  (Christel et al. 2018).
-Due to their ability to catalyze mineral dissolution, L. ferriphilums are used in biomining (Christel et al. 2018). Biomining is an industrial process where living organisms extract met-als from solid material. ´
-L. ferriphilum is important in gold recovery and has been identified in the bio-leaching pile for the recovery of chalcopyrite coppers. In spite its importance much is unknown about this organism, thus mapping the hole genome will provide a better understanding of it physiolog-ical processes (Christel et al. 2018) and thereby improve the efficiency of biomining.
+`Leptospirillum ferriphilum` is a Gram negative, chemolithoautotrophic, and acidophilic bacteria i.e. bacteria that is found in acidic, metal-rich environments. They are obligate aerobe and gain energy only by oxidizing iron, generating ferric iron (Fe3+) using ferrous iron (Fe2+) as an electron donor.  (Christel et al. 2018).
+Due to their ability to catalyze mineral dissolution, `L. ferriphilums` are used in biomining (Christel et al. 2018). Biomining is an industrial process where living organisms extract minrals from solid material. ´
+`L. ferriphilum `is important in gold recovery and has been identified in the bioleaching pile for the recovery of chalcopyrite coppers. In spite its importance much is unknown about this organism, thus mapping the hole genome will provide a better understanding of it physiological processes (Christel et al. 2018) and thereby improve the efficiency of biomining.
+
 ## Aim
-This project is about to re-produce some of the analyses in Christel et al., re-analyzing their data and re-evaluating their biological conclusions.  The aim of the project is to have a deep understanding of some bioinformatic methods relevant in this project and, to get familiar with bioinformatic tools and methods that are commonly used when analyzing sequencing data. One of the purposes is to become aware of the continuous development of these methods and the impact of the updates.
+This project is about to reproduce some of the analyses in Christel et al., reanalyzing their data and reevaluating their biological conclusions.  The aim of the project is to have a deep understanding of some bioinformatic methods relevant in this project and, to get familiar with bioinformatic tools and methods that are commonly used when analyzing sequencing data. One of the purposes is to become aware of the continuous development of these methods and the impact of the updates.
 ## Methods
-To different analyses will be performed. The first is to use PacBio and obtain the whole ge-nome sequence. This will be done through de novo assembly of the genome from long reads. The fully assembled genome will then be annotated to investigate its synteny with a closely-related species. The second is transcriptomics and differential gene expression analysis using paired reads obtained by RNA-seq.
+To different analyses will be performed. The first is to use PacBio and obtain the whole genome sequence. This will be done through de novo assembly of the genome from long reads. The fully assembled genome will then be annotated to investigate its synteny with a closely-related species. The second is transcriptomics and differential gene expression analysis using paired reads obtained by RNA-seq.
 
 **Table 1: Analysis 1, Genome Assembly (Data from WGS):**
 
