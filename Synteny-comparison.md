@@ -2,8 +2,8 @@
 # Synteny comparison
 Synteny comparison is a way to visualize synteny block within two sets of chromosomes between genomes that share a common order of homologous genes derived from a common ancestor that are being compared with each other. 
 
-In this step synteny was compared to fined homologous and conserved genes in L. ferriphilum. 
-The first genome that was compared belongs to L. ferriphilum strain, ML04, of which a completely assembled genome is available. The second genome belong to Leptospirillum, which is another species of the same genus. Finally, Thermodesulfovibrio yellowstonii was chosen to have a good visualization in differences in amount conserved genes between our L. ferriphilum and these other genomes. 
+In this step synteny was compared to fined homologous and conserved genes in _L. ferriphilum_. 
+The first genome that was compared belongs to _L. ferriphilum_ strain, ML04, of which a completely assembled genome is available. The second genome belong to _L. ferrooxidans_ , which is another species of the same genus. Finally, _Thermodesulfovibrio yellowstonii_ was chosen to have a good visualization in differences in amount conserved genes between our _L. ferriphilum_ and these other genomes. 
 
 The pairwise alignment files were created using blast in UPPMAX terminal after loading the required modules. 
 
@@ -19,29 +19,41 @@ Artemis Comparison Tool (locally) and Circoletto ([online](http://tools.bat.infs
 
 ## Results
 
-**Figure 1:** ACT synteny plot. The L. ferriphilum is on top and L.ferriphilum ML04 is on the bottom
+**Figure 1:** ACT synteny plot. The _L. ferriphilum_ is on top and _L.ferriphilum ML04_ is on the bottom
 
 ![Figure ?](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumvsphilumML04act.png)
 
-**Figure 2:** Plot generated with Circoletto. The L. ferriphilum  white and L.ferriphilum ML04 in grey
+**Figure 2:** Plot generated with Circoletto. The _L. ferriphilum_  white and _L.ferriphilum ML04_ in grey
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumLM-04.blasted.png) 
 
-**Figure 3:** ACT synteny plot. The L. ferriphilum is on top and L.ferrooxidans C2-3 is on the bottom
+**Figure 3:** ACT synteny plot. The _L. ferriphilum_ is on top and _L.ferrooxidans C2-3_ is on the bottom
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumvsoxidans_act.png)
 
-**Figure 4:** Plot generated with Circoletto. The L. ferriphilum  white and L.ferrooxidans C2-3 in grey
+**Figure 4:** Plot generated with Circoletto. The _L. ferriphilum_  white and _ L.ferrooxidans_ C2-3 in grey
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/Oxdans.png)
 
-**Figure 5:** ACT synteny plot. The L. ferriphilum is on top and Thermodesulfovibrio yellowstonii is on the bottom
+**Figure 5:** ACT synteny plot. The _L. ferriphilum_ is on top and _Thermodesulfovibrio yellowstonii _is on the bottom
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumvstermo_act.png)
 
-**Figure 6:** Plot generated with Circoletto. The L. ferriphilum  white and Thermodesulfovibrio yellowstonii in grey
+**Figure 6:** Plot generated with Circoletto. The _L. ferriphilum_  white and _Thermodesulfovibrio yellowstonii_ in grey
 
 ![Figure ?](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/thermo.blasted.png)
+
+## Discussion
+
+Our results look good as we have analyzed regions of similarity and the differences between genomes. 
+
+In ACT plots red bands indicate BLAST matches between sequences in the same orientation and blue twisted bands indicate BLAST matches between sequences in opposite orientations. The reason why we see much of the blue band due to sequencing complimentary DNA stand ([discussion](https://github.com/MaryamDost/GenomeAnalysis/wiki/Assembly-Evaluation#discussion) on Assembly Evaluation).
+
+A well conserved gene indicated genes that are beneficial for species adaptation and survival. To analyze conserved genes, we look at homolog genes between _L. ferriphilum_ and 3 other bacteria strains. As we can see in figure 1 and 2 the similarity _L. ferriphilum_ and _L. ferriphilum ML04_is high, which is expected as both belong to the same strain. 
+
+The homology with _L. ferrooxidans_ is however extremely lower than expected, se figure 3 and 4. We have a lot of shuffling and do not have very much sequencing that mapped. This could be due to them adjusting to different environment and obtaining specific beneficial threads. A good comparison between them is found [here](https://www.tandfonline.com/doi/pdf/10.1080/13102818.2002.10819164). 
+
+Synteny analysis between _L. ferrooxidans_ and _T. yellowstonii_ a very little match, se figure 5 and 6. The is not surprising as they are phylogenetically further apart and have different niches, leading to divergence between genomes.  
 
 
 ## Lab-manual questions
