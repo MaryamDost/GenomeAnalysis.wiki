@@ -18,6 +18,6 @@
 
 >[Differential expression analysis](https://github.com/MaryamDost/GenomeAnalysis/wiki/Differential-expression-analysis)
 
-**Conclusion**
+**[Conclusion](https://github.com/MaryamDost/GenomeAnalysis/wiki/Conclusion)**
 
 
