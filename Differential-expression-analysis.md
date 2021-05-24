@@ -93,6 +93,5 @@ DESeq corrects for library size by normalizing the total number of reads so it i
 We could increase sample size or sequencing depth to increase statistical power. In our case both ways will have a significant change but if the sequencing depth reaches 20 million read then increasing the sample size will be more significant. 
 
 ## Reference
-https://bioconductor.org/packages/release/bioc/manuals/DESeq2/man/DESeq2.pdf
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4201821/
-https://www.reneshbedre.com/blog/ma.html
+Ching Travers ,Huang Sijia, Garmirehttps Lana X. (2011) Power analysis and sample size estimation for RNA-Seq differential expression://www.ncbi.nlm.nih.gov/pmc/articles/PMC4201821/
+Bedrehttps Renesh (2021) MA plot to visualize gene expression data using Python://www.reneshbedre.com/blog/ma.html
