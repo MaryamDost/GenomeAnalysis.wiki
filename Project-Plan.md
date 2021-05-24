@@ -1,7 +1,7 @@
 # Project Plan 
 ## Background 
 _Leptospirillum ferriphilum_ is a Gram negative, chemolithoautotrophic, and acidophilic bacteria i.e. bacteria that is found in acidic, metal-rich environments. They are obligate aerobe and gain energy only by oxidizing iron, generating ferric iron (Fe3+) using ferrous iron (Fe2+) as an electron donor.  (Christel et al. 2018).
-Due to their ability to catalyze mineral dissolution, _L. ferriphilums_ are used in biomining (Christel et al. 2018). Biomining is an industrial process where living organisms extract minrals from solid material. ´
+Due to their ability to catalyze mineral dissolution, _L. ferriphilums_ are used in biomining (Christel et al. 2018). Biomining is an industrial process where living organisms extract minrals from solid material. 
 _L. ferriphilum_ is important in gold recovery and has been identified in the bioleaching pile for the recovery of chalcopyrite coppers. In spite its importance much is unknown about this organism, thus mapping the hole genome will provide a better understanding of it physiological processes (Christel et al. 2018) and thereby improve the efficiency of biomining.
 
 ## Aim
