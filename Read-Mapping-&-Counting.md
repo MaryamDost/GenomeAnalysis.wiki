@@ -100,4 +100,4 @@ In our case with multiple replicates, we can calculate the average of the normal
 ## Reference 
 
 
-Wolff Joachim, Bérénice Batut,Rasche Helena(2021) Mapping:https://training.galaxyproject.org/training-material/topics/sequence-analysis/tutorials/mapping/tutorial.html#map-reads-on-a-reference-genome
+Joachim Wolff, Bérénice Batut, Helena Rasche, 2021 Mapping (Galaxy Training Materials). /training-material/topics/sequence-analysis/tutorials/mapping/tutorial.html Online; accessed Tue May 25 2021
