@@ -18,30 +18,31 @@ The pairwise alignment files were created using blast in UPPMAX terminal after l
 Artemis Comparison Tool (locally) and Circoletto ([online](http://tools.bat.infspire.org/circoletto/)) were used as vitalization tools
 
 ## Results
+![Figure ?](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumvsphilumML04act.png)
 
 **Figure 1:** ACT synteny plot. The _L. ferriphilum_ is on top and _L.ferriphilum ML04_ is on the bottom
 
-![Figure ?](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumvsphilumML04act.png)
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumLM-04.blasted.png) 
 
 **Figure 2:** Plot generated with Circoletto. The _L. ferriphilum_  white and _L.ferriphilum ML04_ in grey
 
-![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumLM-04.blasted.png) 
+![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumvsoxidans_act.png)
 
 **Figure 3:** ACT synteny plot. The _L. ferriphilum_ is on top and _L.ferrooxidans C2-3_ is on the bottom
 
-![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumvsoxidans_act.png)
-
-**Figure 4:** Plot generated with Circoletto. The _L. ferriphilum_  white and _ L.ferrooxidans_ C2-3 in grey
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/Oxdans.png)
-
-**Figure 5:** ACT synteny plot. The _L. ferriphilum_ is on top and _Thermodesulfovibrio yellowstonii _is on the bottom
+**Figure 4:** Plot generated with Circoletto. The _L. ferriphilum_  white and _ L.ferrooxidans_ C2-3 in grey
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumvstermo_act.png)
 
-**Figure 6:** Plot generated with Circoletto. The _L. ferriphilum_  white and _Thermodesulfovibrio yellowstonii_ in grey
+**Figure 5:** ACT synteny plot. The _L. ferriphilum_ is on top and _Thermodesulfovibrio yellowstonii _is on the bottom
 
 ![Figure ?](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/thermo.blasted.png)
+
+**Figure 6:** Plot generated with Circoletto. The _L. ferriphilum_  white and _Thermodesulfovibrio yellowstonii_ in grey
+
+
 
 ## Discussion
 
