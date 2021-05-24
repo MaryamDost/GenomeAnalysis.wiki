@@ -32,7 +32,7 @@ Artemis Comparison Tool (locally) and Circoletto ([online](http://tools.bat.infs
 
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/Oxdans.png)
-**Figure 4:** Plot generated with Circoletto. The _L. ferriphilum_  white and _ L.ferrooxidans_ C2-3 in grey
+**Figure 4:** Plot generated with Circoletto. The _L. ferriphilum_  white and _L.ferrooxidans_ C2-3 in grey
 
 ![](https://github.com/MaryamDost/GenomeAnalysis/blob/main/imagesAndpdfs/philumvstermo_act.png)
 
@@ -52,9 +52,9 @@ In ACT plots red bands indicate BLAST matches between sequences in the same orie
 
 A well conserved gene indicated genes that are beneficial for species adaptation and survival. To analyze conserved genes, we look at homolog genes between _L. ferriphilum_ and 3 other bacteria strains. As we can see in figure 1 and 2 the similarity _L. ferriphilum_ and _L. ferriphilum ML04_is high, which is expected as both belong to the same strain. 
 
-The homology with _L. ferrooxidans_ is however extremely lower than expected, se figure 3 and 4. We have a lot of shuffling and do not have very much sequencing that mapped. This could be due to them adjusting to different environment and obtaining specific beneficial threads. A good comparison between them is found [here](https://www.tandfonline.com/doi/pdf/10.1080/13102818.2002.10819164). 
+The homology with _L. ferrooxidans_ is however extremely lower than expected, se figure 3 and 4. We have a lot of shuffling and do not have very much sequencing that mapped. This could be due to them adjusting to different environment and thereby obtaining specific beneficial threads. A good comparison between them is found [here](https://www.tandfonline.com/doi/pdf/10.1080/13102818.2002.10819164). 
 
-Synteny analysis between _L. ferrooxidans_ and _T. yellowstonii_ a very little match, se figure 5 and 6. The is not surprising as they are phylogenetically further apart and have different niches, leading to divergence between genomes.  
+Synteny analysis between _L. ferriphilum_ and _T. yellowstonii_ shows a very little match, se figure 5 and 6. This is not surprising as they are phylogenetically further apart and have different niches, leading to higher divergence between genomes.  
 
 
 ## Lab-manual questions
