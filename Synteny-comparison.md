@@ -77,7 +77,13 @@ How important is the number of threads when you blast against a database, or aga
 It is important when sequences are extremely long. When allowing a higher number of threads, BLAST will run jobs in parallel, so it will process the job faster and thus reduces the running time of the jobs. However, for shorter sequence the number of treads will not have any significant effect.
 
 ## Reference
-https://www.ncbi.nlm.nih.gov/books/NBK62051/
-https://www.tandfonline.com/doi/pdf/10.1080/13102818.2002.10819164
-https://www.ncbi.nlm.nih.gov/books/NBK1734/
+
+Fassler Jan,Cooper Peter(2011)BLAST Glossary:https://www.ncbi.nlm.nih.gov/books/NBK62051/
+T. Tzvetkova, S. Selenska-Pobell & V. Groudeva (2002) Recovery and
+Characterization of LeptospirillumFerrooxidans/LeptospirillumFerriphilum and Acidithiobacillus
+Ferrooxidans Natural Isolates from Uranium Mining Waste Piles, Biotechnology & Biotechnological
+Equipment, 16:1, 111-117, DOI: 10.1080/13102818.2002.10819164: https://doi.org/10.1080/13102818.2002.10819164
+Wheeler D, Bhagwat M. BLAST QuickStart: Example-Driven Web-Based BLAST Tutorial. In: Bergman NH, editor. Comparative Genomics: Volumes 1 and 2. Totowa (NJ): Humana Press; 2007. Chapter 9. Available from: https://www.ncbi.nlm.nih.gov/books/NBK1734/
+
+
 
