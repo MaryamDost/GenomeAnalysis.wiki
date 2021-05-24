@@ -100,4 +100,4 @@ In our case with multiple replicates, we can calculate the average of the normal
 ## Reference 
 
 
-https://training.galaxyproject.org/training-material/topics/sequence-analysis/tutorials/mapping/tutorial.html#map-reads-on-a-reference-genome
+Wolff Joachim, Bérénice Batut,Rasche Helena(2021) Mapping:https://training.galaxyproject.org/training-material/topics/sequence-analysis/tutorials/mapping/tutorial.html#map-reads-on-a-reference-genome
