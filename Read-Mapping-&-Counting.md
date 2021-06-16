@@ -18,7 +18,7 @@ After containing BAM and gff file Htseq was used to count reads. A detailed code
 ## Results 
 **Table 1:** The percentage of reads that mapped back to the genome and the output values from read counting.  
 
-|Sample	   |Treatment   | Mapped Reads (%)|Total no. genes aligned| No feature(%)| Ambiguous (%)|Low alignment quality genes(%) |Genes not aligned(%)|
+|Sample	   |Treatment   | Mapped Reads (%)|total no. of reads aligned to genes| No feature(%)| Ambiguous (%)|Low alignment quality genes(%) |Genes not aligned(%)|
 |:---------|:----------|:--------------- |:----------------------|:--------------|:-----------|:---------------------------|:-------------------|
 |ERR2036629|Continuous |99.53            |43709513               |2.44           |0.47        |44.46                       |0.21                |
 |ERR2036630|Continuous |99.56            |44106931               |2.44           |0.29        |45.42                       |0.21                |
@@ -69,7 +69,7 @@ This definitely differs in prokaryotes, mainly due to the lack of introns and al
 
 - What percentage of reads map to genes?
 
-For continuous cultures around 2-3% of reads mapped to genes in the genome, for bioleach-ing cultures however around 45% mapped to genes. 
+For continuous cultures around 2-3% of reads mapped to genes in the genome, for bioleaching cultures however around 45% mapped to genes. 
 
 - How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
 
